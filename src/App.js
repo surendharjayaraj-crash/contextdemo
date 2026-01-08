@@ -7,9 +7,11 @@ import { LoginContext } from './context/LoginContext'
 function App() {
   const[profileinfo,setProfileInfo]=useState(false)
   const[name,setName,]=useState('')
+  const[pwd,setPwd]=useState('')
+  // const[profileinfo,setProfileInfo]=useState('null')
   return (
     <div>
-      <LoginContext.Provider value={{name,setName,setProfileInfo}}>
+      <LoginContext.Provider value={{name,setName,pwd,setPwd,setProfileInfo}}>
       {profileinfo ? <Profile/> : <Login/> }
       </LoginContext.Provider>
     </div>
